@@ -209,7 +209,7 @@ jobs:
   build:
     name: Build
     needs: [check_status]
-    runs-on: warp-macos-26-arm64-6x
+    runs-on: xcode-27
     permissions:
       contents: write
     outputs:
